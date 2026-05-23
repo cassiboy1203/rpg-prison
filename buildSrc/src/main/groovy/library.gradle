@@ -1,0 +1,22 @@
+
+plugins {
+    id 'java'
+}
+
+repositories {
+    mavenCentral()
+}
+
+java {
+    toolchain.languageVersion.set(JavaLanguageVersion.of(21))
+}
+
+dependencies {
+    testImplementation group: 'org.junit.jupiter', name: 'junit-jupiter', version: '5.11.1'
+    testImplementation group: 'org.mockito', name: 'mockito-core', version: '5.11.0'
+}
+
+test {
+    useJUnitPlatform()
+}
+

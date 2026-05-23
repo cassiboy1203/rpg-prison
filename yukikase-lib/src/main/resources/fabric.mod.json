@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "yukikase-lib",
+  "version": "${version}",
+
+  "name": "yukikase-lib",
+  "description": "Library mod",
+  "authors": [],
+  "contact": {},
+
+  "license": "All-Rights-Reserved",
+  "icon": "assets/yukikase-lib/icon.png",
+
+  "environment": "server",
+  "entrypoints": {
+    "fabric-datagen": ["com.yukikase.yukikaseLib.client.YukikaseLibDataGenerator"],
+    "main": ["com.yukikase.yukikaseLib.YukikaseLib"]
+  },
+
+  "mixins": [
+    "yukikase-lib.mixins.json"
+    ,{
+      "config": "yukikase-lib.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}
